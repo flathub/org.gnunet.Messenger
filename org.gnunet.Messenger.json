@@ -91,8 +91,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/jedisct1/libsodium/releases/download/1.0.22-RELEASE/libsodium-1.0.22.tar.gz",
-                    "sha512": "8f392de781f09578d9a32000a4198e8d199ab910743017af3b3c5cae8053f745bcc885a9417fcaffb03b832400d829aef3a93c065bbb77b92598d882b6dcf187",
+                    "url": "https://github.com/jedisct1/libsodium/releases/download/1.0.23-RELEASE/libsodium-1.0.23.tar.gz",
+                    "sha512": "3370058a6081fbb674ef7ba327acbd503732c74a0f0cf1ad6968754ec42c6e3eb7aa1de82246e4b0582219cd689c55eae09af18f9cde801ca04c5459c03fa3ad",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://api.github.com/repos/jedisct1/libsodium/releases/latest",
